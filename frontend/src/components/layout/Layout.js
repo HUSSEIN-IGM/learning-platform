@@ -1,0 +1,17 @@
+import React from 'react';
+import Navbar from '../common/Navbar';
+import Footer from '../common/Footer';
+
+const Layout = ({ children }) => {
+  return (
+    <div className="layout">
+      <Navbar />
+      <main className="main-content">
+        {children}
+      </main>
+      <Footer />
+    </div>
+  );
+};
+
+export default Layout;
